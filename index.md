@@ -39,6 +39,7 @@
 - [OnTime](https://www.getontime.no/) Free open-source software for managing rundowns and event timers. Runs on the local network with apps for Windows, macOS, and Linux. OSC controllable.
 - [Stagetimer.io](https://stagetimer.io/) A web service for remotely controlled timer displays. Also includes talent messaging, to remind them to hold the mic closer. Free for limited devices. By [Lukas Hermann](https://twitter.com/_lhermann)
 - [OSC Timer](https://apps.apple.com/us/app/osc-timer/id1487250917) iPad App that displays a countdown timer and is completely adjustable via OSC, with messages for adding time, sending text notes to the presenter, and changing the animation. Also includes simple OSC debugging tools! **$4**
+- [ProTimer](https://srdjankotarlic.github.io/protimer/) Run up to three timers on separate displays or add a countdown to OBS. Adjust time over the local network with OSC, Bitfocus Companion or a phone. Windows x64 and Apple Silicon Mac. [MIT source](https://github.com/srdjankotarlic/protimer), official installers **$1** once.
 
 # Video
 - [ProjectorManager](http://www.sigmasix.ch/projectormanager/) Mac App for control of any PJLink enabled video projector or display over network.
